@@ -9,3 +9,8 @@ Welcome to the miniRT wiki!
     
 2. HDR rendering 이해하기
 3. 
+
+
+# reference
+
+[RayTracingCSG](https://web.cse.ohio-state.edu/~parent.1/classes/681/Lectures/19.RayTracingCSG.pdf)
